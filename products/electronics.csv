@@ -1,0 +1,41 @@
+ID,Product Name,Category,Price,Description
+1,iPhone 15 Pro,Mobile Phones,$999,Latest Apple smartphone with advanced camera system
+2,Samsung Galaxy S24,Mobile Phones,$899,Flagship Android phone with AI features
+3,Google Pixel 8,Mobile Phones,$799,Google's latest smartphone with computational photography
+4,USB-C Fast Charger,Chargers,$49,30W fast charging adapter for multiple devices
+5,Lightning Charger,Chargers,$29,Apple Lightning fast charger
+6,Wireless Charger Pad,Chargers,$39,Qi-compatible wireless charging pad
+7,Sony WH-1000XM5,Headphones,$399,Premium noise-canceling headphones
+8,Apple AirPods Pro,Headphones,$249,Wireless earbuds with active noise cancellation
+9,Samsung Galaxy Buds,Headphones,$149,True wireless earbuds with 360-degree audio
+10,Anker PowerBank 20000mAh,Power Banks,$49,High-capacity portable power bank
+11,Belkin Power Bank 10000mAh,Power Banks,$39,Compact portable charger
+12,Xiaomi Power Bank 30000mAh,Power Banks,$59,Ultra-high capacity power bank
+13,USB-C Cable 2M,Cables,$15,Durable USB-C charging and data cable
+14,HDMI 2.1 Cable,Cables,$25,High-speed HDMI cable for 4K video
+15,Lightning Cable,Cables,$19,Apple Lightning connector cable
+16,Tempered Glass Screen Protector,Screen Protectors,$12,Protective glass for smartphone screens
+17,Privacy Screen Protector,Screen Protectors,$15,Anti-spy screen protector
+18,Silicone Phone Case,Phone Cases,$15,Durable protective silicone case
+19,Leather Phone Case,Phone Cases,$29,Premium leather protective case
+20,Rugged Phone Case,Phone Cases,$35,Heavy-duty protective case with shock absorption
+21,iPad Pro 12.9\" ,Tablets,$1199,Professional tablet with M2 chip
+22,Samsung Galaxy Tab S9,Tablets,$899,Large Android tablet with AMOLED display
+23,Apple iPad Air,Tablets,$599,Mid-range iPad with powerful processor
+24,MacBook Pro 14\" ,Laptops,$1999,Professional laptop with M3 Pro chip
+25,Dell XPS 13,Laptops,$1299,Ultrabook with Intel processor
+26,Lenovo ThinkPad X1,Laptops,$1399,Business laptop with excellent keyboard
+27,Apple Watch Series 9,Smartwatches,$399,Premium smartwatch with health tracking
+28,Samsung Galaxy Watch 6,Smartwatches,$299,Android smartwatch with AMOLED display
+29,Garmin Forerunner 965,Smartwatches,$599,Sports smartwatch with GPS
+30,JBL Charge 5,Portable Speakers,$179,Waterproof portable Bluetooth speaker
+31,Bose SoundLink Mini,Portable Speakers,$149,Compact high-quality speaker
+32,UE Boom 3,Portable Speakers,$199,360-degree sound portable speaker
+33,Anker USB Hub 7-Port,USB Hubs,$39,Multi-port USB hub for connectivity
+34,Belkin USB-C Hub,USB Hubs,$99,Premium USB-C hub with multiple ports
+35,Canon EOS R5,Digital Cameras,$3899,Professional mirrorless camera
+36,Sony A7R V,Digital Cameras,$3198,High-resolution full-frame camera
+37,GoPro Hero 12,Action Cameras,$499,Waterproof action camera for adventures
+38,DJI Air 3S,Drones,$1199,Advanced drone with excellent camera
+39,Kindle Paperwhite,E-Readers,$139,Waterproof e-reader with backlight
+40,Samsung Frame TV,Home Entertainment,$2499,Smart TV that displays artwork when off
